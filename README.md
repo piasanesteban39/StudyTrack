@@ -54,10 +54,14 @@ Never commit `.env` or expose database credentials in client-side JavaScript.
 ## Deployment
 Deploy `server/` as one Vercel project and `client/` as a separate static Vercel project. Add `DATABASE_URL` and `CLIENT_ORIGIN` in the server Vercel Environment Variables. After deploying the server, update `client/config.js` with the server URL ending in `/api`, then deploy the client.
 
-Live URL: _Add after deployment._
+Live URL: studytrack-client-kohl.vercel.app
 
 ## Team and roles
-_Add team member names and their actual responsibilities._
+| Member | Role / what they built |
+|---|---|
+| _Pia San Esteban_ | _Database conversion, Supabase setup_ |
+| _Fe jay Pacay_ | _API routes and validation_ |
+| _Danica Talaran_ | _Client pages, styling, accessibility_ |
 
 ## Changes from the Week 14 design
 - Kept the original three-table design (`users`, `subjects`, `tasks`).
