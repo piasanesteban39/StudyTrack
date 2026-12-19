@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>StudyTrack | Tasks</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><a class="brand" href="list.html">StudyTrack</a><nav><a class="active" href="list.html">Tasks</a><a href="form.html">Add Task</a></nav></header>
+<main>
+<section class="intro"><div><small>MY SCHOOL WORK</small><h1>Tasks</h1><p>Track activities and deadlines in one place.</p></div><a class="button" href="form.html">+ Add Task</a></section>
+<section class="summary"><article>All Tasks <b id="allCount">—</b></article><article>In Progress <b id="progressCount">—</b></article><article>Completed <b id="completedCount">—</b></article></section>
+<section class="card">
+<div class="list-heading"><div><h2>Task List</h2><p class="muted">Search and manage your school activities.</p></div></div>
+<div class="filters"><label class="grow">Search tasks<input id="search" type="search" placeholder="Search by task or subject"></label><label>Status<select id="statusFilter"><option value="">All statuses</option><option>Pending</option><option>In Progress</option><option>Completed</option></select></label></div>
+<div id="feedback" class="message" role="status" aria-live="polite">Loading tasks…</div>
+<div class="table-wrap"><table><thead><tr><th>Task</th><th>Subject</th><th>Due date</th><th>Status</th><th>Actions</th></tr></thead><tbody id="taskRows"></tbody></table></div>
+<div id="emptyState" class="empty" hidden>No tasks found. Add your first task.</div>
+</section>
+</main>
+<script src="config.js"></script><script src="js/api.js"></script><script src="js/list.js"></script>
+</body></html>

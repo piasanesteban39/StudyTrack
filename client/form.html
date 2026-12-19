@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>StudyTrack | Task Form</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header><a class="brand" href="list.html">StudyTrack</a><nav><a href="list.html">Tasks</a><a class="active" href="form.html">Add Task</a></nav></header>
+<main class="formpage"><a class="back" href="list.html">← Back to tasks</a><section class="card form-card"><small>TASK DETAILS</small><h1 id="formTitle">Add a Task</h1><p class="muted">Enter your school activity details.</p>
+<div id="feedback" class="message" role="alert" aria-live="polite"></div>
+<form id="taskForm" novalidate>
+<label for="subject_id">Subject <span>*</span></label><select id="subject_id" name="subject_id" required><option value="">Loading subjects…</option></select><small class="field-error" id="subjectError"></small>
+<label for="task_title">Task title <span>*</span></label><input id="task_title" name="task_title" maxlength="150" required placeholder="e.g. Week 15 CRUD Activity"><small class="field-error" id="titleError"></small>
+<label for="description">Description</label><textarea id="description" name="description" rows="4" placeholder="Details or instructions"></textarea>
+<label for="due_date">Due date</label><input id="due_date" name="due_date" type="date">
+<label for="status">Status <span>*</span></label><select id="status" name="status" required><option>Pending</option><option>In Progress</option><option>Completed</option></select>
+<div class="actions"><button class="button" id="saveButton" type="submit">Save Task</button><a class="button secondary" href="list.html">Cancel</a></div>
+</form></section></main>
+<script src="config.js"></script><script src="js/api.js"></script><script src="js/form.js"></script></body></html>
